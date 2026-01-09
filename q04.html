@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 4: Fraction Calculator | IT 358 Assignment 05</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent: #e74c3c;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 1.5rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        nav {
+            background: var(--accent);
+            padding: 0.8rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav ul {
+            padding: 0;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 0;
+        }
+        nav li {
+            margin: 0 20px;
+            transition: transform 0.3s;
+        }
+        nav li:hover {
+            transform: translateY(-3px);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: rgba(255,255,255,0.2);
+            text-decoration: none;
+        }
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 30px auto;
+            overflow: hidden;
+            padding: 25px;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.08);
+            border-radius: 8px;
+        }
+        h1, h2 {
+            color: var(--primary);
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        h2 {
+            border-bottom: 3px solid var(--secondary);
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+        .question {
+            margin-bottom: 40px;
+            padding: 20px;
+            border-radius: 8px;
+            background: #f8f9fa;
+            transition: all 0.3s ease;
+            border-left: 4px solid var(--secondary);
+        }
+        .btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background: var(--primary);
+            transform: translateY(-3px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: var(--dark);
+            color: white;
+            margin-top: 40px;
+        }
+        .screenshot {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            margin: 20px 0;
+        }
+        .back-btn {
+            background: var(--accent);
+        }
+        .back-btn:hover {
+            background: #c0392b;
+        }
+        .screenshot-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        @media (max-width: 768px) {
+            .screenshot-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Question 4: Fraction Calculator</h1>
+        <p>IT 358 Assignment 05: Stefan</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="a05_Stefan.html">Home</a></li>
+            <li><a href="q01.html">Question 1</a></li>
+            <li><a href="q02.html">Question 2</a></li>
+            <li><a href="q03.html">Question 3</a></li>
+            <li><a href="q04.html">Question 4</a></li>
+            <li><a href="q05.html">Question 5</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <section class="question">
+            <h2>Fraction Calculator with SwiftUI and MVVM</h2>
+            <p>This question involves building a Fraction Calculator using Swift and SwiftUI with MVVM pattern and unit tests.</p>
+            
+            <h3>Implementation Details</h3>
+            <ul>
+                <li>Created <code>Fraction</code> struct with automatic reduction to lowest terms</li>
+                <li>Implemented <code>FractionViewModel</code> for arithmetic operations (add, subtract, multiply, divide)</li>
+                <li>Built SwiftUI interface with:
+                    <ul>
+                        <li>Input fields for two fractions</li>
+                        <li>Operation buttons (+, -, ×, ÷)</li>
+                        <li>Result display with error handling</li>
+                    </ul>
+                </li>
+                <li>Handled edge cases (division by zero, negative denominators)</li>
+                <li>Created comprehensive unit tests for both Fraction and FractionViewModel</li>
+            </ul>
+            
+            <h3>Screenshots</h3>
+            <p>Below are screenshots showing the app in action:</p>
+            <div class="screenshot-grid">
+                <img src="OutputImages/q04_screen1.png" alt="Fraction Calculator Initial Screen" class="screenshot">
+                <img src="OutputImages/q04_screen2.png" alt="Fraction Addition" class="screenshot">
+                <img src="OutputImages/q04_screen3.png" alt="Fraction Subtraction" class="screenshot">
+                <img src="OutputImages/q04_screen4.png" alt="Fraction Multiplication" class="screenshot">
+                <img src="OutputImages/q04_screen5.png" alt="Fraction Division" class="screenshot">
+                <img src="OutputImages/q04_screen6.png" alt="Fraction Division"
+                    class="screenshot">
+                <img src="OutputImages/q04_screen7.png" alt="cannot be divided by zero" class="screenshot">
+                <img src="OutputImages/q04_screen8.png" alt="Please enter valid integer" class="screenshot">
+            </div>
+            <a href="a05_stefan.html" class="btn back-btn">Back to Home</a>
+        </section>
+    </div>
+</body>
+</html>

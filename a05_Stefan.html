@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT 358 Assignment 05: Stefan</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent: #e74c3c;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 1.5rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        nav {
+            background: var(--accent);
+            padding: 0.8rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav ul {
+            padding: 0;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 0;
+        }
+        nav li {
+            margin: 0 20px;
+            transition: transform 0.3s;
+        }
+        nav li:hover {
+            transform: translateY(-3px);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: rgba(255,255,255,0.2);
+            text-decoration: none;
+        }
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 30px auto;
+            overflow: hidden;
+            padding: 25px;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.08);
+            border-radius: 8px;
+        }
+        h1, h2 {
+            color: var(--primary);
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        h2 {
+            border-bottom: 3px solid var(--secondary);
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+        .question {
+            margin-bottom: 40px;
+            padding: 20px;
+            border-radius: 8px;
+            background: #f8f9fa;
+            transition: all 0.3s ease;
+            border-left: 4px solid var(--secondary);
+        }
+        .question:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+        .btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background: var(--primary);
+            transform: translateY(-3px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: var(--dark);
+            color: white;
+            margin-top: 40px;
+        }
+        .assignment-overview {
+            background: linear-gradient(135deg, #e0f7fa, #bbdefb);
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .question-number {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        .question-title {
+            display: inline;
+            font-size: 1.4rem;
+            color: var(--primary);
+        }
+        .highlight {
+            background-color: #ffeb3b;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>IT 358 Assignment 05: Stefan</h1>
+        <p>Mobile and Cloud Computing</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="a05_Stefan.html">Home</a></li>
+            <li><a href="q01.html">Question 1</a></li>
+            <li><a href="q02.html">Question 2</a></li>
+            <li><a href="q03.html">Question 3</a></li>
+            <li><a href="q04.html">Question 4</a></li>
+            <li><a href="q05.html">Question 5</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <section id="home" class="assignment-overview">
+            <h2>Assignment Overview</h2>
+            <p>This assignment demonstrates proficiency in iOS development with Swift and SwiftUI, including protocol conformance, sorting, MVVM pattern, unit testing, and building a loan calculator and fraction calculator.</p>
+        </section>
+        
+        <section id="q1" class="question">
+            <div class="question-number">1</div>
+            <h2 class="question-title">Discountable Protocol Implementation</h2>
+            <p>Create a Command Line Tool project that adds a Discountable protocol and updates the Item class to conform to it. The discount is applied for item "apple2".</p>
+            <p>Key Requirements:</p>
+            <ul>
+                <li>Define Discountable protocol with discount function</li>
+                <li>Update Item class to conform to protocol</li>
+                <li>Apply $0.30 discount only for "apple2"</li>
+                <li>Test with data from Assignment 04</li>
+            </ul>
+            <a href="q01.html" class="btn">View Question 1 Details</a>
+        </section>
+        
+        <section id="q2" class="question">
+            <div class="question-number">2</div>
+            <h2 class="question-title">Comparable Protocol Implementation</h2>
+            <p>Create a Command Line Tool project that adds the Comparable protocol to the Item class and sorts the items by price.</p>
+            <p>Key Requirements:</p>
+            <ul>
+                <li>Implement Comparable protocol for Item class</li>
+                <li>Sort items by price (least expensive first)</li>
+                <li>Handle any number of input items</li>
+                <li>Test with data from Assignment 04</li>
+            </ul>
+            <a href="q02.html" class="btn">View Question 2 Details</a>
+        </section>
+        
+        <section id="q3" class="question">
+            <div class="question-number">3</div>
+            <h2 class="question-title">Loan Calculator App</h2>
+            <p>Building a SwiftUI Loan Calculator App using MVVM and unit tests.</p>
+            <p>Key Requirements:</p>
+            <ul>
+                <li>Implement MVVM pattern (Model-View-ViewModel)</li>
+                <li>Create LoanCalculation model and LoanCalculatorViewModel</li>
+                <li>Build LoanCalculatorView with SwiftUI</li>
+                <li>Implement unit tests using XCTest</li>
+                <li>Calculate monthly payments, total payments, and total interest</li>
+            </ul>
+            <a href="q03.html" class="btn">View Question 3 Details</a>
+        </section>
+        
+        <section id="q4" class="question">
+            <div class="question-number">4</div>
+            <h2 class="question-title">Fraction Calculator</h2>
+            <p>Build a Fraction Calculator using Swift and SwiftUI with MVVM pattern and unit tests.</p>
+            <p>Key Requirements:</p>
+            <ul>
+                <li>Create Fraction struct with reduction to lowest terms</li>
+                <li>Implement FractionViewModel for arithmetic operations</li>
+                <li>Build SwiftUI interface for calculator</li>
+                <li>Handle invalid inputs and division by zero</li>
+                <li>Comprehensive unit tests for Fraction and FractionViewModel</li>
+            </ul>
+            <a href="q04.html" class="btn">View Question 4 Details</a>
+        </section>
+        
+        <section id="q5" class="question">
+            <div class="question-number">5</div>
+            <h2 class="question-title">Rewards Tracker App</h2>
+            <p>Develop a SwiftUI-based iOS app to track reward items with unit testing.</p>
+            <p>Key Requirements:</p>
+            <ul>
+                <li>Create RewardData model and RewardStore view model</li>
+                <li>Build RewardView with SwiftUI interface</li>
+                <li>Implement add, remove, and move functionality</li>
+                <li>Calculate total points</li>
+                <li>Write unit tests for RewardStore logic</li>
+            </ul>
+            <a href="q05.html" class="btn">View Question 5 Details</a>
+        </section>
+    </div>
+</body>
+</html>

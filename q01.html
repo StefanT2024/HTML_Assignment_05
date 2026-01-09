@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 1: Discountable Protocol | IT 358 Assignment 05</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent: #e74c3c;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 1.5rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        nav {
+            background: var(--accent);
+            padding: 0.8rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav ul {
+            padding: 0;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 0;
+        }
+        nav li {
+            margin: 0 20px;
+            transition: transform 0.3s;
+        }
+        nav li:hover {
+            transform: translateY(-3px);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding: 5px 10px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: rgba(255,255,255,0.2);
+            text-decoration: none;
+        }
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 30px auto;
+            overflow: hidden;
+            padding: 25px;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.08);
+            border-radius: 8px;
+        }
+        h1, h2 {
+            color: var(--primary);
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        h2 {
+            border-bottom: 3px solid var(--secondary);
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+        .question {
+            margin-bottom: 40px;
+            padding: 20px;
+            border-radius: 8px;
+            background: #f8f9fa;
+            transition: all 0.3s ease;
+            border-left: 4px solid var(--secondary);
+        }
+        .btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background: var(--primary);
+            transform: translateY(-3px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: var(--dark);
+            color: white;
+            margin-top: 40px;
+        }
+        .screenshot {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            margin: 20px 0;
+        }
+        .back-btn {
+            background: var(--accent);
+        }
+        .back-btn:hover {
+            background: #c0392b;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Question 1: Discountable Protocol Implementation</h1>
+        <p>IT 358 Assignment 05: Stefan</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="a05_Stefan.html">Home</a></li>
+            <li><a href="q01.html">Question 1</a></li>
+            <li><a href="q02.html">Question 2</a></li>
+            <li><a href="q03.html">Question 3</a></li>
+            <li><a href="q04.html">Question 4</a></li>
+            <li><a href="q05.html">Question 5</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <section class="question">
+            <h2>Discountable Protocol Implementation</h2>
+            <p>This question involves creating a Command Line Tool project that adds a Discountable protocol and updates the Item class to conform to it.</p>
+            
+            <h3>Implementation Details</h3>
+            <ul>
+                <li>Created a <code>Discountable</code> protocol with <code>discount(_itemName: String) -> Double</code> function</li>
+                <li>Updated the <code>Item</code> class to conform to the <code>Discountable</code> protocol</li>
+                <li>Implemented the discount function to apply $0.30 discount only for item named "apple2"</li>
+                <li>Tested with data from Assignment 04</li>
+            </ul>
+            
+            <h3>Screenshots</h3>
+            <p>Below are screenshots showing the program output:</p>
+            <img src="OutputImages/q01_output1.png" alt="Question 1 Output Screenshot 1" class="screenshot">
+            <img src="OutputImages/q01_output2.png" alt="Question 1 Output Screenshot 2" class="screenshot">
+            
+            <a href="a05_stefan.html" class="btn back-btn">Back to Home</a>
+        </section>
+    </div>
+</body>
+</html>
